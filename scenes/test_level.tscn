@@ -5,7 +5,7 @@
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ix7xd"]
 normal = Vector2(0.007983778, -0.9999682)
-distance = -636.94775
+distance = -764.94366
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_paw1w"]
 texture = ExtResource("2_x4b8f")
@@ -181,7 +181,7 @@ position = Vector2(-76, 19)
 shape = SubResource("WorldBoundaryShape2D_ix7xd")
 
 [node name="Player" parent="." unique_id=82887438 instance=ExtResource("3_tmr53")]
-position = Vector2(40, 488)
+position = Vector2(144, 512)
 
 [node name="TileMap" type="TileMap" parent="." unique_id=752110310]
 physics_interpolation_mode = 1
